@@ -23,5 +23,15 @@
   "github_initial_verified_commit": "f51caf4c1d536660d8298b1dd8e432848d3a7c26",
   "github_initial_verified_tree": "2d086dee6ccf7adb6d8a03f34396d171e0511de9",
   "github_verified_file_count": 51,
-  "github_transport": "Connected GitHub Git-data API; native Git transport was unavailable in the execution environment."
+  "github_transport": "Connected GitHub Git-data API; native Git transport was unavailable in the execution environment.",
+  "github_ci_status": "success",
+  "github_ci_verified_commit": "eb031ef1528ca0501fb186a7cbd63ffa338b5e43",
+  "github_ci_workflow_run_id": 46040175771,
+  "github_ci_workflow_url": "https://github.com/Giterborista/Decisiontree/actions/runs/46040175771",
+  "github_ci_verified_steps": [
+    "Install Graphviz",
+    "Install recorded Python dependencies",
+    "Run tests",
+    "Verify release payload"
+  ]
 }

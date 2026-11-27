@@ -90,7 +90,7 @@ The retained evidence does not establish the origin of every earlier component, 
 
 ## 7. What has been checked and what remains
 
-The initial release check ran 23 automated tests, including EN/FR behaviour, all 119 individual answer-option submissions, exports, source-file preservation, language switching and real Graphviz rendering. This is evidence of tested behaviour, not proof of all possible answer combinations, scientific validity or effectiveness with researchers.
+The initial release check ran 23 automated tests, including EN/FR behaviour, all 119 individual answer-option submissions, exports, source-file preservation, language switching and real Graphviz rendering. The subsequent [GitHub Linux check](https://github.com/Giterborista/Decisiontree/actions/runs/46040175771) also passed dependency installation, tests and release verification. This is evidence of tested behaviour, not proof of all possible answer combinations, scientific validity or effectiveness with researchers.
 
 Important existing limitations remain. The hosted website has not been compared with this local snapshot. Three exclusion-reference warnings and a literal placeholder typo are preserved. Browser cookies limit the size and durability of progress. Incomplete grouped-screen submissions can partially update the answer log before a later required-field error rejects the screen. The developer guide documents these issues and the separate live-hosting, security, translation and scientific checks still needed. They were not silently repaired in an archival copy.
 

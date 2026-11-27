@@ -20,16 +20,16 @@
       "sha256": "c83ebf8b53ac4972bb67c0ee42f3382a0189d731d24672f63a3038909eb67b21"
     },
     "DEVELOPER_GUIDE.md": {
-      "bytes": 69617,
-      "sha256": "a0e713f69b84ab19048f7009541b03a293e599fcd48fb02cda637a4fd0c1babc"
+      "bytes": 70591,
+      "sha256": "c008da038b36b065c7b945d2cfbb6f2fb9497475b7970273c011a1298d22c254"
     },
     "LICENSE": {
       "bytes": 787,
       "sha256": "5282a7f29b944db806dd4452c2be7be254222e7cbb5f2be4f97354fa2ffbe691"
     },
     "README.md": {
-      "bytes": 13603,
-      "sha256": "6da96e6a699c24da01b9c7a8d07acda7e0e04d67dc08099186ae4c37b015ac3c"
+      "bytes": 13779,
+      "sha256": "8bd5800eab882dc36cdf7e7a642ee8d9cc56a89a9942e103cf74d762e628219a"
     },
     "VERSION": {
       "bytes": 10,
@@ -136,8 +136,8 @@
       "sha256": "bd6493067d06252a153bcd0a1b64691255632426aab9aa3789dfdcac82384b13"
     },
     "publication/decisions.json": {
-      "bytes": 1674,
-      "sha256": "1da7126239a2cf37ed9faf7b1da03ccd198d42d53797b2a1da2e38bc3bbe27fe"
+      "bytes": 2078,
+      "sha256": "2507d2f7b520d0854952de83ac1ba008ca6cb97f6e220f1436cb9c36c49e11b7"
     },
     "publication/zenodo-metadata.draft.json": {
       "bytes": 5705,

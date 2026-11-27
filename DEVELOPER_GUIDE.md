@@ -142,7 +142,7 @@ Run commands from the extracted release root. Runtime files are local; no OpenAI
 
 ### Install the environment
 
-The recorded reference environment is CPython 3.13.5, Flask 3.1.0, openpyxl 3.1.5 and Graphviz 14.0.2 on macOS. The Python lock file records the installed dependency versions; it is not an operating-system or binary-wheel archive. The proposed GitHub workflow tests Python 3.13 on Linux; it has not run on GitHub while this candidate remains local.
+The recorded reference environment is CPython 3.13.5, Flask 3.1.0, openpyxl 3.1.5 and Graphviz 14.0.2 on macOS. The Python lock file records the installed dependency versions; it is not an operating-system or binary-wheel archive. The GitHub workflow tests Python 3.13 on Linux and has now [completed successfully](https://github.com/Giterborista/Decisiontree/actions/runs/46040175771), including dependency installation and release verification. The recorded macOS environment remains a separate reference environment.
 
 ```bash
 python3.13 -m venv .venv
@@ -385,11 +385,15 @@ The synthetic example initially omitted required fields on a grouped screen. Tha
 
 After consolidation into the two main guides, the combined suite was rerun: all 23 tests passed in 4.313 seconds. The added documentation verification checks the guide set and local links/anchors. A temporary rebuild from the structured English-guide source reproduced the text of all three existing PDF pages; the packaged PDF bytes were left unchanged. These checks validate the documentation reorganisation and helper compatibility, not an independent scientific or live-browser review.
 
+### Confirmed GitHub Linux check
+
+The [workflow run](https://github.com/Giterborista/Decisiontree/actions/runs/46040175771) for commit `eb031ef1528ca0501fb186a7cbd63ffa338b5e43` completed successfully. The job reported success for Graphviz installation, installation of the recorded Python dependencies, the test command and release-payload verification. This is network-enabled Linux evidence in addition to the original offline-seeded macOS checks. It does not establish that the current PythonAnywhere deployment matches the package or complete the independent browser/scientific/translation reviews. This metadata-only documentation update records that verified checkpoint; it does not retrospectively change the referenced commit.
+
 ### Environment and reproducibility limits
 
 The test environment was an initially empty CPython 3.13 virtual environment populated offline from the exact nine distributions listed in the lock file. It does not use `--system-site-packages`; each copied distribution file was checked against the reference file. `ENVIRONMENT.json` and `ISOLATED_ENVIRONMENT.json` record versions and the method. Dependencies themselves are not bundled in the release.
 
-An ordinary online pip installation could not retrieve packages from the configured or public index in this execution environment, including an explicit public-index attempt. Therefore a successful new PyPI installation is **not** claimed. The supplied lock file and proposed GitHub CI install should be checked in a network-enabled environment before stating that online installation has been verified. No global package environment was modified.
+An ordinary online pip installation could not retrieve packages from the configured or public index in this execution environment, including an explicit public-index attempt. A successful new online installation was therefore not established by the local environment. Subsequently, the network-enabled GitHub Linux workflow successfully completed its recorded dependency-install step, tests and release verification; that separate evidence is recorded below. No global package environment was modified.
 
 The optional PDF rebuild ran with ReportLab 4.4.9 in the bundled documentation runtime; the application needs neither ReportLab nor an AI service at runtime. Graphviz 14.0.2 was used for the local graph checks. A different host can produce different graph layout/font rendering without changing the branching logic.
 
@@ -499,7 +503,7 @@ Selected existing repository: `Giterborista/Decisiontree`; its name and private 
 
 The first upload used the connected GitHub Git-data API because native Git transport could not resolve the host in the execution environment. The remote tree matched the local Git tree exactly. The upload extended the original initial commit on `main`; no force-push or visibility change was used. The local preparation commits have a separate history from the remote API-created commits; clone the remote repository for future synchronized Git work rather than assuming the preparation branch has identical commit ancestry.
 
-The workflow in `.github/workflows/checks.yml` only installs dependencies and runs checks on GitHub. It has read-only contents permission and does not deploy the website or publish a release. It has not run until a confirmed GitHub execution exists. If a check fails, distinguish network/environment issues from changed application behaviour and retain relevant evidence.
+The workflow in `.github/workflows/checks.yml` only installs dependencies and runs checks on GitHub. It has read-only contents permission and does not deploy the website or publish a release. A successful execution is now confirmed in the verification section. If a check fails, distinguish network/environment issues from changed application behaviour and retain relevant evidence.
 
 ### Before a public release or Zenodo publication
 
