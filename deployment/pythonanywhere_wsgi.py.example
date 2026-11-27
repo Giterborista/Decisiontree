@@ -1,0 +1,13 @@
+# Paste into the application's PythonAnywhere WSGI configuration and edit the path.
+# Keep the real WSGI configuration private. Do not commit a real secret to GitHub.
+import os
+import sys
+
+release_directory = '/home/YOUR_USERNAME/ELSC-Questionnaire-v1.0.0-rc1'
+sys.path.insert(0, release_directory)
+
+# Supply the real value through your private hosting configuration before this import.
+# os.environ['FLASK_SECRET_KEY'] = 'YOUR_NEW_PRIVATE_SECRET_OF_AT_LEAST_32_CHARACTERS'
+# Optional: os.environ['ELSC_OUTPUT_DIR'] = '/home/YOUR_USERNAME/private_elsc_results'
+
+from deployment.wsgi import application

@@ -1,0 +1,118 @@
+{
+  "snapshot_date": "2026-11-27",
+  "candidate_version": "1.0.0-rc1",
+  "source_scope": "Local project snapshot; not retrieved or verified against PythonAnywhere.",
+  "files": [
+    {
+      "source": "WebPage_Codes_and_Docs/app.py",
+      "release": "WebPage_Codes_and_Docs/app.py",
+      "sha256": "ad2308e48247c74d9b68d277f3d8ada254acdf833a49a3da4bb963fbd432ebf5",
+      "status": "byte-identical local source"
+    },
+    {
+      "source": "WebPage_Codes_and_Docs/localization.py",
+      "release": "WebPage_Codes_and_Docs/localization.py",
+      "sha256": "31f6c5f2e9d0ba125a215de26a6551fd90437c4b1119949b17d5abd71d419244",
+      "status": "byte-identical local source"
+    },
+    {
+      "source": "WebPage_Codes_and_Docs/ui_fr.json",
+      "release": "WebPage_Codes_and_Docs/ui_fr.json",
+      "sha256": "0b09b293544a2841a0241eda73e96a78de84a86e0c891a5bc7e88aa22710a222",
+      "status": "byte-identical local source"
+    },
+    {
+      "source": "WebPage_Codes_and_Docs/Questionnaire.xlsx",
+      "release": "WebPage_Codes_and_Docs/Questionnaire.xlsx",
+      "sha256": "96955699d76dd5c7c8320be09a687af65c797fff53f66f35114edf74cea909c7",
+      "status": "byte-identical local source"
+    },
+    {
+      "source": "WebPage_Codes_and_Docs/Questionnaire_FR.xlsx",
+      "release": "WebPage_Codes_and_Docs/Questionnaire_FR.xlsx",
+      "sha256": "681f8560b2dbabfa7ca3df668a3216bc3d58eb191e14cc13783d1d7a4561219d",
+      "status": "byte-identical local source"
+    },
+    {
+      "source": "WebPage_Codes_and_Docs/intro.md",
+      "release": "WebPage_Codes_and_Docs/intro.md",
+      "sha256": "6e7361a2afb7750815dba342e361552ce70794ba593ef2a130fe98af2d0e7b2d",
+      "status": "byte-identical local source"
+    },
+    {
+      "source": "WebPage_Codes_and_Docs/intro_FR.md",
+      "release": "WebPage_Codes_and_Docs/intro_FR.md",
+      "sha256": "74a4527a4c396eea99ac1b061b130895451064baf07262848892052937a4299c",
+      "status": "byte-identical local source"
+    },
+    {
+      "source": "WebPage_Codes_and_Docs/Overview.png",
+      "release": "WebPage_Codes_and_Docs/Overview.png",
+      "sha256": "bd87c5f2f9325de07ae2e09792ebd70b1a46c16c60c5e54bdbed7dc58c17a62d",
+      "status": "byte-identical local source"
+    },
+    {
+      "source": "WebPage_Codes_and_Docs/Overview_FR.png",
+      "release": "WebPage_Codes_and_Docs/Overview_FR.png",
+      "sha256": "9327c748019152a6471e6d1cc63c1566cd9a7da76fd7f115d3611989889111ff",
+      "status": "byte-identical local source"
+    },
+    {
+      "source": "WebPage_Codes_and_Docs/Feedback_form.xlsx",
+      "release": "WebPage_Codes_and_Docs/Feedback_form.xlsx",
+      "sha256": "7e75dcb9c3a45f74cfc6622ab005b4b477118ce279212eb606d28947889420fc",
+      "status": "byte-identical local source"
+    },
+    {
+      "source": "WebPage_Codes_and_Docs/Feedback_form_FR.xlsx",
+      "release": "WebPage_Codes_and_Docs/Feedback_form_FR.xlsx",
+      "sha256": "b9306894940104876ce6c264af953b1c335a2a36fdee31c573202f2f1951c72b",
+      "status": "byte-identical local source"
+    },
+    {
+      "source": "WebPage_Codes_and_Docs/ELSC_Project_UI_FR.pdf",
+      "release": "WebPage_Codes_and_Docs/ELSC_Project_UI_FR.pdf",
+      "sha256": "3207d15058d5f32b92c5a77d18697fbcc59dc3288cb5df595ee97e70610ca487",
+      "status": "byte-identical local source"
+    },
+    {
+      "source": "tests/test_bilingual.py",
+      "release": "tests/test_bilingual.py",
+      "sha256": "1b6eb148d1c02adb4f4f8117b5e598783e4f667b377a4add1946bf32bf08281d",
+      "status": "byte-identical local source"
+    },
+    {
+      "source": "Questionnaire_App/questionnaire_editor.py",
+      "release": "authoring/questionnaire_editor.py",
+      "sha256": "29f5b5ccd2e18d02fb055800ca16b24a44d6abffc7495921dc8a03463ea88967",
+      "status": "byte-identical local source"
+    },
+    {
+      "source": "WebPage_Codes_and_Docs/translations/questionnaire_fr.json",
+      "release": "authoring/questionnaire_fr.json",
+      "sha256": "e8360865c12651b435e1ea16fc33fabddcb2caa72194c3c1ed2a58a40a555f42",
+      "status": "byte-identical local source"
+    },
+    {
+      "source": "WebPage_Codes_and_Docs/translations/feedback_fr.json",
+      "release": "authoring/feedback_fr.json",
+      "sha256": "c1b3e0589ae946935d48ef63c30c90af921baeae76c77fb66977da959d3c66e1",
+      "status": "byte-identical local source"
+    }
+  ],
+  "excluded": [
+    {
+      "source": "WebPage_Codes_and_Docs/ELSC_Project_UI.pdf",
+      "sha256": "689e999881131836371e5eaac2446ce92cd88714aee724ba87e06e2d07cd5a29",
+      "reason": "Obsolete login instructions; replaced by a newly documented English guide in the release only."
+    },
+    {
+      "source": "WebPage_Codes_and_Docs/Assessment_standard.py; ILCD_Tree_Visual.py; ILCD_req_and_rec.xlsx; Knowledge_Graph/",
+      "reason": "Not imported by the packaged runtime; report knowledge graph feature disabled. Unassessed supplementary research assets are outside this release."
+    },
+    {
+      "source": "Autosaves, backups, temporary exports, real respondent files, caches and machine settings",
+      "reason": "Not necessary to redeploy; intentionally outside the publication candidate."
+    }
+  ]
+}

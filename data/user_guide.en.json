@@ -1,0 +1,85 @@
+{
+  "language": "en",
+  "blocks": [
+    {
+      "kind": "title",
+      "text": "ELSC questionnaire: interface guide"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Guide for the preserved English/French prototype. Prepared 27 November 2026. This document describes the current interface; historical login instructions are not required."
+    },
+    {
+      "kind": "section",
+      "text": "1. Start and answer questions"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Open the deployed website or the documented local preview. Read the introduction and select Go to questionnaire. The historical /login address redirects to the introduction; this version does not ask for respondent login credentials."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Use ENG or FR in the header to change the display language. Submit the current screen before switching. Previously submitted choices are retained; text entered but not submitted can be lost when navigating. Free text stays in the language in which you entered it."
+    },
+    {
+      "kind": "paragraph",
+      "text": "The central panel shows the current topic, question, help/examples and available answers. Depending on the question, enter text, select one answer or select several answers. Some options require an explanation. Related questions can be grouped on one screen; menus can open different branches. Unavailable choices are disabled and accompanied by a warning when available."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Select Next to submit the screen and continue. Required information must be supplied before proceeding. Back returns to earlier questions or, at the beginning, the information page. Reset clears the current questionnaire and restarts it. The language choice is retained."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Progress indicates advancement along the questionnaire path. Some answers satisfy several requirements, so the percentage can advance unevenly. Last saved reflects session progress; it is not confirmation that a server workbook was saved."
+    },
+    {
+      "kind": "paragraph",
+      "text": "The header provides feedback-form and interface-guide downloads in the chosen language. Use the feedback form while testing, then return it using the contact address shown in the application. Do not include confidential study information in a feedback form without appropriate arrangements."
+    },
+    {
+      "kind": "section",
+      "text": "2. Parameters, topics and decision tree"
+    },
+    {
+      "kind": "paragraph",
+      "text": "Toggle the parameters panel to view parameter names, topics and recorded selections. Parameter names remain English. Known controlled values can be displayed in French while their stored values remain canonical English."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Topics provide navigation within the active questionnaire path. Some remain locked until earlier answers define that path. Follow the proposed order initially and use topic navigation to revisit answers. A filter helps locate selections in a long list."
+    },
+    {
+      "kind": "paragraph",
+      "text": "The decision-tree panel represents questions, answer options and branching. Toggle it on or off, move the graph, expand the view, zoom in or out and recenter on the active position. The graph labels follow the chosen language; the underlying identifiers and edges are preserved. Graph rendering requires the Graphviz dot executable on the host."
+    },
+    {
+      "kind": "paragraph",
+      "text": "The experimental report knowledge graph is disabled in this version and should not be expected to appear. There is no current A+ text-size control or logout button in this interface. Use the browser's own zoom controls if needed."
+    },
+    {
+      "kind": "section",
+      "text": "3. Review and retain the results"
+    },
+    {
+      "kind": "paragraph",
+      "text": "At completion, inspect the question-and-answer review. Back returns to the questionnaire. Start Over resets it. A complete review is important because automated input checks do not validate the scientific suitability of the choices or establish conformity with an LCA standard."
+    },
+    {
+      "kind": "paragraph",
+      "text": "Download results creates an Excel copy on your device. It does not create a server workbook. Save results on the server explicitly creates a copy for project review in the host's configured output directory. Use the confirmation message to distinguish that action from the session-progress timestamp."
+    },
+    {
+      "kind": "paragraph",
+      "text": "The output has a readable questionnaire review and a structured-parameters sheet. French output uses French sheet names and human headings. Structured parameter names and controlled preset values remain English. Source questions and comments can follow the selected language. Free text is preserved without automatic translation."
+    },
+    {
+      "kind": "paragraph",
+      "text": "The application holds in-progress answers in a signed browser cookie, which is not encrypted. Browser retention and cookie-size limits apply. This is not a respondent-account system or a guaranteed cross-device resume service. Save or download an appropriate final copy, and discuss access and retention arrangements with the project team before entering confidential information."
+    },
+    {
+      "kind": "paragraph",
+      "text": "The prototype helps record preliminary LCA goal and scope choices. It does not calculate environmental impacts or certify that an assessment meets ISO or ILCD requirements. Contact the project team through the address displayed in the website for methodological questions and feedback."
+    }
+  ]
+}

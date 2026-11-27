@@ -1,0 +1,52 @@
+{
+  "method": "Empty venv seeded offline from the exact installed reference distributions; no system-site-packages bridge.",
+  "network_install": "Not verified: pip could not retrieve packages from configured or public index in this execution environment.",
+  "redistribution": "Dependencies are not included in the release archive.",
+  "distributions": [
+    {
+      "distribution": "Flask",
+      "version": "3.1.0",
+      "copied_files": 34
+    },
+    {
+      "distribution": "Werkzeug",
+      "version": "3.1.3",
+      "copied_files": 66
+    },
+    {
+      "distribution": "Jinja2",
+      "version": "3.1.6",
+      "copied_files": 34
+    },
+    {
+      "distribution": "MarkupSafe",
+      "version": "3.0.2",
+      "copied_files": 14
+    },
+    {
+      "distribution": "itsdangerous",
+      "version": "2.2.0",
+      "copied_files": 16
+    },
+    {
+      "distribution": "click",
+      "version": "8.1.8",
+      "copied_files": 24
+    },
+    {
+      "distribution": "blinker",
+      "version": "1.9.0",
+      "copied_files": 11
+    },
+    {
+      "distribution": "openpyxl",
+      "version": "3.1.5",
+      "copied_files": 201
+    },
+    {
+      "distribution": "et_xmlfile",
+      "version": "1.1.0",
+      "copied_files": 9
+    }
+  ]
+}

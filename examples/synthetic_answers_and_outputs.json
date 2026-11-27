@@ -1,0 +1,147 @@
+{
+  "synthetic": true,
+  "complete_assessment": false,
+  "description": "Partial demonstration generated through Q1 and the grouped screen starting at Q8; intermediate path questions were omitted intentionally. Not a complete or real assessment.",
+  "history": [
+    [
+      "Q1",
+      "A1.1",
+      [
+        [
+          "Commissioner",
+          "Synthetic researcher; demonstration group; fictional membrane project"
+        ]
+      ]
+    ],
+    [
+      "Q8",
+      "A8.1",
+      [
+        [
+          "Object of analysis",
+          "Product"
+        ]
+      ]
+    ],
+    [
+      "Q9",
+      "A9.1",
+      [
+        [
+          "System definition",
+          "Fictional membrane module - synthetic example"
+        ]
+      ]
+    ]
+  ],
+  "answers_log": [
+    [
+      "Commissioner",
+      "Synthetic researcher; demonstration group; fictional membrane project"
+    ],
+    [
+      "Object of analysis",
+      "Product"
+    ],
+    [
+      "System definition",
+      "Fictional membrane module - synthetic example"
+    ]
+  ],
+  "readable": {
+    "en": [
+      {
+        "question": "Please provide your name, your lab/group, and your project name.",
+        "answers": [
+          "Synthetic researcher; demonstration group; fictional membrane project"
+        ],
+        "notes": []
+      },
+      {
+        "question": "Do you want to assess the potential life cycle environmental impacts of product(s), service(s), or an organisation?",
+        "answers": [
+          "Product"
+        ],
+        "notes": []
+      },
+      {
+        "question": "Please name the product, service, or the organisation you want to assess. Please also provide a short description of it.",
+        "answers": [
+          "Fictional membrane module - synthetic example"
+        ],
+        "notes": []
+      }
+    ],
+    "fr": [
+      {
+        "question": "Veuillez indiquer votre nom, votre laboratoire/groupe et le nom de votre projet.",
+        "answers": [
+          "Synthetic researcher; demonstration group; fictional membrane project"
+        ],
+        "notes": []
+      },
+      {
+        "question": "Souhaitez-vous évaluer les impacts environnementaux potentiels du cycle de vie d’un ou plusieurs produits, d’un ou plusieurs services, ou d’une organisation ?",
+        "answers": [
+          "Produit"
+        ],
+        "notes": []
+      },
+      {
+        "question": "Veuillez nommer le produit, le service ou l’organisation que vous souhaitez évaluer. Veuillez également en fournir une brève description.",
+        "answers": [
+          "Fictional membrane module - synthetic example"
+        ],
+        "notes": []
+      }
+    ]
+  },
+  "structured": {
+    "en": [
+      {
+        "parameter": "Commissioner",
+        "value": "Synthetic researcher; demonstration group; fictional membrane project",
+        "source_question": "Q1 - Please provide your name, your lab/group, and your project name.",
+        "value_type": "Free text",
+        "comment": ""
+      },
+      {
+        "parameter": "Object of analysis",
+        "value": "Product",
+        "source_question": "Q8 - Do you want to assess the potential life cycle environmental impacts of product(s), service(s), or an organisation?",
+        "value_type": "Selected answer",
+        "comment": ""
+      },
+      {
+        "parameter": "System definition",
+        "value": "Fictional membrane module - synthetic example",
+        "source_question": "Q9 - Please name the product, service, or the organisation you want to assess. Please also provide a short description of it.",
+        "value_type": "Free text",
+        "comment": ""
+      }
+    ],
+    "fr": [
+      {
+        "parameter": "Commissioner",
+        "value": "Synthetic researcher; demonstration group; fictional membrane project",
+        "source_question": "Q1 - Veuillez indiquer votre nom, votre laboratoire/groupe et le nom de votre projet.",
+        "value_type": "Free text",
+        "comment": ""
+      },
+      {
+        "parameter": "Object of analysis",
+        "value": "Product",
+        "source_question": "Q8 - Souhaitez-vous évaluer les impacts environnementaux potentiels du cycle de vie d’un ou plusieurs produits, d’un ou plusieurs services, ou d’une organisation ?",
+        "value_type": "Selected answer",
+        "comment": ""
+      },
+      {
+        "parameter": "System definition",
+        "value": "Fictional membrane module - synthetic example",
+        "source_question": "Q9 - Veuillez nommer le produit, le service ou l’organisation que vous souhaitez évaluer. Veuillez également en fournir une brève description.",
+        "value_type": "Free text",
+        "comment": ""
+      }
+    ]
+  }
+}

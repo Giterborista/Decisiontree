@@ -1,0 +1,24 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "ELSC questionnaire cached worksheets and parsed graph, version 1.0.0",
+  "type": "object",
+  "required": ["schema_version", "language", "source", "start_qid", "question_order", "sheets", "questions"],
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": {"const": "1.0.0"},
+    "language": {"enum": ["en", "fr"]},
+    "source": {"type": "object", "required": ["workbook", "sha256", "formula_policy"], "additionalProperties": false,
+      "properties": {"workbook": {"type": "string"}, "sha256": {"type": "string", "pattern": "^[a-f0-9]{64}$"}, "formula_policy": {"type": "string"}}},
+    "start_qid": {"type": "string"},
+    "question_order": {"type": "array", "items": {"type": "string"}},
+    "sheets": {"type": "array", "items": {"type": "object", "required": ["name", "headers", "rows"], "additionalProperties": false,
+      "properties": {"name": {"type": "string"}, "headers": {"type": "array"}, "rows": {"type": "array", "items": {
+        "type": "object", "required": ["excel_row", "values"], "additionalProperties": false,
+        "properties": {"excel_row": {"type": "integer", "minimum": 2}, "values": {"type": "array"}}}}}}},
+    "questions": {"type": "array", "items": {"type": "object", "required": ["question_id", "text", "type_of_answer", "answers"],
+      "properties": {"question_id": {"type": "string"}, "text": {"type": "string"}, "type_of_answer": {"type": "string"},
+        "answers": {"type": "array", "items": {"type": "object", "required": ["answer_id", "text", "next_qid", "parameter", "preset", "data_points"],
+          "properties": {"answer_id": {"type": "string"}, "text": {"type": "string"}, "next_qid": {"type": ["string", "null"]},
+            "parameter": {"type": ["string", "null"]}, "preset": {"type": ["string", "null"]}, "data_points": {"type": "array"}}}}}}}
+  }
+}

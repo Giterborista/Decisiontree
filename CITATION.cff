@@ -1,0 +1,25 @@
+{
+  "cff-version": "1.2.0",
+  "message": "Review-candidate citation metadata. Confirm the complete authorship, licences and final version before public release; no DOI has been assigned.",
+  "type": "software",
+  "title": "ELSC decision tree and questionnaire for life cycle assessment",
+  "version": "1.0.0-rc1",
+  "authors": [
+    {
+      "family-names": "Barilli",
+      "given-names": "Francesco",
+      "affiliation": "Empa"
+    }
+  ],
+  "abstract": "An English/French Flask questionnaire for recording goal and scope choices for life cycle assessment, with Excel-based branching and readable and structured outputs. Local release candidate for review.",
+  "keywords": [
+    "life cycle assessment",
+    "LCA",
+    "ACV",
+    "questionnaire",
+    "decision tree",
+    "goal and scope",
+    "research software"
+  ],
+  "repository-code": "https://github.com/Giterborista/Decisiontree"
+}

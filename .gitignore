@@ -1,0 +1,15 @@
+.venv/
+.env
+__pycache__/
+*.pyc
+.DS_Store
+user_outputs/
+upload/
+dist/
+tmp/
+*.pem
+*.key
+*.log
+~$*
+.questionnaire_editor_autosave/
+.questionnaire_editor_backups/
