@@ -1,5 +1,5 @@
 {
-  "status": "private_review_push_authorized",
+  "status": "private_review_repository",
   "candidate_version": "1.0.0-rc1",
   "final_version": null,
   "authorship_confirmed": false,
@@ -12,11 +12,16 @@
   "github_repository_url": "https://github.com/Giterborista/Decisiontree",
   "zenodo_version_doi": null,
   "zenodo_concept_doi": null,
-  "notes": "GitHub is connected. The existing private Decisiontree repository was inspected and contains only a short initial README. The user-authorized review upload will extend its main branch while retaining its existing initial commit. Public licences and Zenodo publication remain unapproved; the hosted PythonAnywhere snapshot has not been compared.",
+  "notes": "The user-authorized review package was uploaded to the existing private Decisiontree repository. Its original initial commit is retained as the parent. All 51 remote blob paths/hashes and private visibility were verified against the local release. The recorded initial commit is a verified checkpoint; the following metadata/documentation update records that result. Public reuse licences, complete attribution and any public release/Zenodo DOI remain unresolved. The hosted PythonAnywhere snapshot has not been compared.",
   "github_private_push_authorized": true,
   "github_target_name": "Decisiontree",
   "github_target_visibility": "private",
-  "github_push_status": "prepared_for_connector_upload",
+  "github_push_status": "uploaded_and_verified",
   "documentation": "README.md and DEVELOPER_GUIDE.md; runtime intro Markdown is separate website content.",
-  "github_owner": "Giterborista"
+  "github_owner": "Giterborista",
+  "github_branch": "main",
+  "github_initial_verified_commit": "f51caf4c1d536660d8298b1dd8e432848d3a7c26",
+  "github_initial_verified_tree": "2d086dee6ccf7adb6d8a03f34396d171e0511de9",
+  "github_verified_file_count": 51,
+  "github_transport": "Connected GitHub Git-data API; native Git transport was unavailable in the execution environment."
 }
